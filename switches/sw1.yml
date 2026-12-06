@@ -1,1 +1,2 @@
-switch: sw1-core
+switch: sw1
+vlan: 20
